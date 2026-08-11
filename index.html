@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Hill Drive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game">
+<canvas id="gameCanvas"></canvas>
+
+<div class="hud">
+<div class="hud-box">
+<span>🏁</span>
+<div>
+<small>DISTANCE</small>
+<strong id="distance">0 m</strong>
+</div>
+</div>
+
+<div class="hud-box">
+<span>🪙</span>
+<div>
+<small>COINS</small>
+<strong id="coins">0</strong>
+</div>
+</div>
+
+<div class="fuel">
+<div class="fuel-top">
+<span>⛽ FUEL</span>
+<strong id="fuelText">100%</strong>
+</div>
+<div class="fuel-bar">
+<div id="fuelBar"></div>
+</div>
+</div>
+</div>
+
+<div id="message" class="message">
+<h1>HILL DRIVE</h1>
+<p>Reach as far as possible!</p>
+<button id="startBtn">START GAME</button>
+</div>
+
+<div id="gameOver" class="message hidden">
+<h1 id="gameOverTitle">CRASH!</h1>
+<p>Distance: <b id="finalDistance">0 m</b></p>
+<p>Coins: <b id="finalCoins">0</b></p>
+<button id="restartBtn">PLAY AGAIN</button>
+</div>
+
+<div class="controls">
+<button id="leftBtn" class="control">◀</button>
+<button id="rightBtn" class="control">▶</button>
+</div>
+
+<div class="instructions">
+A / ← Brake &nbsp;&nbsp; D / → Gas
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
